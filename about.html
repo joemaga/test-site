@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About | NEXUS - Digital Intelligence</title>
+    
+    <!-- Variable Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Inter Tight"', 'sans-serif'],
+                    },
+                    colors: {
+                        base: '#050505',
+                        surface: '#0d0d0e',
+                        surface2: '#161618',
+                        accent: '#43ac9d',
+                    },
+                    spacing: {
+                        '128': '32rem',
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <!-- Custom CSS for Liquid Glassmorphism & Effects -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="antialiased font-sans selection:bg-accent selection:text-black min-h-screen flex flex-col">
+
+    <!-- Thumb-Zone / Floating Navigation -->
+    <nav class="floating-nav liquid-glass">
+        <a href="index.html" class="nav-logo hidden md:block" style="text-decoration:none;">NEXUS</a>
+        <div class="flex items-center space-x-1 md:space-x-2">
+            <a href="index.html" class="nav-link" data-page="index.html">Home</a>
+            <a href="services.html" class="nav-link" data-page="services.html">Services</a>
+            <a href="about.html" class="nav-link hidden md:block" data-page="about.html">About</a>
+            <a href="contact.html" class="nav-link hidden md:block" data-page="contact.html">Contact</a>
+        </div>
+        <a href="contact.html" class="btn-solid py-2 px-4 shadow-[0_0_10px_rgba(67,172,157,0.3)]" style="text-decoration:none;">Get Started</a>
+    </nav>
+
+    <!-- Main Content Envelope -->
+    <main class="flex-grow pt-32 pb-32 px-4 md:px-8 max-w-7xl mx-auto w-full">
+        
+        <!-- Header Section -->
+        <header class="flex flex-col items-center text-center mb-24 reveal relative">
+            <div class="tech-label mb-8">Process.execute() // Origins</div>
+            <h1 class="text-4xl md:text-6xl lg:text-7xl font-medium tracking-tighter leading-[1.05] mb-6">
+                Constructing the <br> <span class="text-accent-gradient italic">Digital Future</span>
+            </h1>
+            <p style="color:#a1a1aa;" class="text-lg md:text-xl max-w-2xl leading-relaxed font-light mx-auto">
+                We are a syndicate of digital architects, systems engineers, and strategic analysts dedicated to resolving critical infrastructure scaling bottlenecks.
+            </p>
+        </header>
+
+        <!-- Brand Story (High Contrast Typography) -->
+        <section class="max-w-4xl mx-auto mb-32 reveal space-y-12 text-center md:text-left">
+            <h2 class="text-2xl md:text-4xl font-light leading-snug">
+                Founded in 2014, Nexus began with a discrete theory: <br>
+                <span class="font-medium text-white">"Analog systems will inevitably collapse under digital velocity."</span>
+            </h2>
+            <div class="w-16 h-px bg-white/20 mx-auto md:mx-0"></div>
+            <p style="color:#a1a1aa;" class="text-lg leading-relaxed">
+                We focus intensely on demystifying complex technical debt. Our mandate is not just to write code, but to engineer deterministic, mathematically-sound foundations that allow enterprises to scale indefinitely. We build the silent engines powering the world's most resilient applications.
+            </p>
+        </section>
+
+        <!-- The Syndicate (Team Grid) -->
+        <section class="mb-32">
+            <div class="flex justify-between items-end mb-8 reveal">
+                <h2 class="text-3xl md:text-4xl font-medium tracking-tight">The Syndicate</h2>
+                <div class="tech-label hidden md:inline-block">Operatives: 50+</div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <!-- Team Member 1 -->
+                <div class="bento-card liquid-glass p-8 flex flex-col items-center text-center reveal magnetic-wrap">
+                    <div class="magnetic-glow"></div>
+                    <div class="relative z-10">
+                        <div class="w-32 h-32 rounded-full overflow-hidden mb-6 border border-white/10 ring-4 ring-accent/10">
+                            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&h=400&fit=crop" alt="CEO" class="w-full h-full object-cover filter grayscale hover:grayscale-0 transition-all duration-500">
+                        </div>
+                        <h3 class="text-xl font-medium mb-1 text-white">James Sterling</h3>
+                        <p class="text-accent text-xs font-mono tracking-widest uppercase mb-4">Command Node [CEO]</p>
+                        <p style="color:#a1a1aa;" class="text-sm">Architectural visionary. Directs global operations and high-level structural integrity.</p>
+                    </div>
+                </div>
+
+                <!-- Team Member 2 -->
+                <div class="bento-card liquid-glass p-8 flex flex-col items-center text-center reveal magnetic-wrap transition delay-100">
+                    <div class="magnetic-glow"></div>
+                    <div class="relative z-10">
+                        <div class="w-32 h-32 rounded-full overflow-hidden mb-6 border border-white/10 ring-4 ring-accent/10">
+                            <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=400&h=400&fit=crop" alt="CTO" class="w-full h-full object-cover filter grayscale hover:grayscale-0 transition-all duration-500">
+                        </div>
+                        <h3 class="text-xl font-medium mb-1 text-white">Elena Rodriguez</h3>
+                        <p class="text-accent text-xs font-mono tracking-widest uppercase mb-4">Logic Core [CTO]</p>
+                        <p style="color:#a1a1aa;" class="text-sm">Master parser. Designs serverless deployment pipelines and governs code repositories.</p>
+                    </div>
+                </div>
+
+                <!-- Team Member 3 -->
+                <div class="bento-card liquid-glass p-8 flex flex-col items-center text-center reveal magnetic-wrap transition delay-200">
+                    <div class="magnetic-glow"></div>
+                    <div class="relative z-10">
+                        <div class="w-32 h-32 rounded-full overflow-hidden mb-6 border border-white/10 ring-4 ring-accent/10">
+                            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=400&h=400&fit=crop" alt="Design Lead" class="w-full h-full object-cover filter grayscale hover:grayscale-0 transition-all duration-500">
+                        </div>
+                        <h3 class="text-xl font-medium mb-1 text-white">Marcus Chen</h3>
+                        <p class="text-accent text-xs font-mono tracking-widest uppercase mb-4">Visual Matrix [CDO]</p>
+                        <p style="color:#a1a1aa;" class="text-sm">Frontend orchestrator. Maps cognitive psychology directly into interactive DOM elements.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Simplified Footer -->
+        <footer class="border-t border-white/5 pt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-xs text-gray-600 font-mono reveal">
+            <div>&copy; 2026 NEXUS INNOVATIONS. ALL RIGHTS RESERVED.</div>
+            <div class="flex gap-4">
+                <a href="#" class="hover:text-accent transition-colors">TWITTER</a>
+                <a href="#" class="hover:text-accent transition-colors">GITHUB</a>
+                <a href="#" class="hover:text-accent transition-colors">SYSTEM_STATUS</a>
+            </div>
+        </footer>
+
+    </main>
+
+    <!-- Global Interactions Script -->
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | NEXUS - Digital Intelligence</title>
+    
+    <!-- Variable Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Inter Tight"', 'sans-serif'],
+                    },
+                    colors: {
+                        base: '#050505',
+                        surface: '#0d0d0e',
+                        surface2: '#161618',
+                        accent: '#43ac9d',
+                    },
+                    spacing: {
+                        '128': '32rem',
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <!-- Custom CSS for Liquid Glassmorphism & Effects -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="antialiased font-sans selection:bg-accent selection:text-black min-h-screen flex flex-col">
+
+    <!-- Thumb-Zone / Floating Navigation -->
+    <nav class="floating-nav liquid-glass">
+        <a href="index.html" class="nav-logo hidden md:block" style="text-decoration:none;">NEXUS</a>
+        <div class="flex items-center space-x-1 md:space-x-2">
+            <a href="index.html" class="nav-link" data-page="index.html">Home</a>
+            <a href="services.html" class="nav-link" data-page="services.html">Services</a>
+            <a href="about.html" class="nav-link hidden md:block" data-page="about.html">About</a>
+            <a href="contact.html" class="nav-link hidden md:block" data-page="contact.html">Contact</a>
+        </div>
+        <a href="contact.html" class="btn-solid py-2 px-4 shadow-[0_0_10px_rgba(67,172,157,0.3)]" style="text-decoration:none;">Get Started</a>
+    </nav>
+
+    <!-- Main Content Envelope -->
+    <main class="flex-grow pt-32 pb-32 px-4 md:px-8 max-w-7xl mx-auto w-full">
+        
+        <!-- Header Section -->
+        <header class="flex flex-col mb-16 reveal relative">
+            <div class="tech-label mb-8 self-start">Socket.connect() // Incoming</div>
+            <h1 class="text-4xl md:text-6xl font-medium tracking-tighter leading-[1.05] mb-6">
+                Establish <span class="text-accent-gradient italic">Connection</span>
+            </h1>
+            <p style="color:#a1a1aa;" class="text-lg max-w-xl leading-relaxed font-light">
+                Transmit your parameters. Our analysts will parse your requirements and compile an architecture response within 24 hours.
+            </p>
+        </header>
+
+        <!-- Contact Grid -->
+        <section class="mb-32">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-24">
+                
+                <!-- Left: Terminal Contact Info -->
+                <div class="flex flex-col gap-8 reveal">
+                    <div class="bento-card liquid-glass p-8 flex items-center gap-6 magnetic-wrap">
+                        <div class="magnetic-glow"></div>
+                        <div class="relative z-10 w-12 h-12 rounded-full border border-white/10 flex items-center justify-center bg-surface shrink-0 text-white">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                        </div>
+                        <div class="relative z-10">
+                            <h3 class="text-sm font-medium mb-1 text-white uppercase tracking-widest font-mono">Terminal Voice</h3>
+                            <p style="color:#a1a1aa;" class="text-sm">+1 (555) 123-4567</p>
+                        </div>
+                    </div>
+
+                    <div class="bento-card liquid-glass p-8 flex items-center gap-6 magnetic-wrap transition delay-75">
+                        <div class="magnetic-glow"></div>
+                        <div class="relative z-10 w-12 h-12 rounded-full border border-white/10 flex items-center justify-center bg-surface shrink-0 text-white">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                        </div>
+                        <div class="relative z-10">
+                            <h3 class="text-sm font-medium mb-1 text-white uppercase tracking-widest font-mono">Packet Drop</h3>
+                            <p style="color:#a1a1aa;" class="text-sm">hello@nexusinnovations.com</p>
+                        </div>
+                    </div>
+
+                    <div class="bento-card liquid-glass p-8 flex items-center gap-6 magnetic-wrap transition delay-150">
+                        <div class="magnetic-glow"></div>
+                        <div class="relative z-10 w-12 h-12 rounded-full border border-white/10 flex items-center justify-center bg-surface shrink-0 text-white">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                        </div>
+                        <div class="relative z-10">
+                            <h3 class="text-sm font-medium mb-1 text-white uppercase tracking-widest font-mono">Physical Node</h3>
+                            <p style="color:#a1a1aa;" class="text-sm">123 Tech Blvd, Suite 400<br>San Francisco, CA 94107</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right: Glassmorphism Form -->
+                <div class="bento-card liquid-glass p-8 md:p-12 reveal magnetic-wrap">
+                    <div class="magnetic-glow"></div>
+                    <form class="relative z-10 flex flex-col gap-6" onsubmit="event.preventDefault(); alert('Packet transmitted. Awaiting acknowledgment.');">
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <div>
+                                <label class="glass-label">Parameter: FirstName</label>
+                                <input type="text" class="glass-input" required placeholder="John">
+                            </div>
+                            <div>
+                                <label class="glass-label">Parameter: LastName</label>
+                                <input type="text" class="glass-input" required placeholder="Doe">
+                            </div>
+                        </div>
+
+                        <div>
+                            <label class="glass-label">Parameter: Protocol_Address (Email)</label>
+                            <input type="email" class="glass-input" required placeholder="john@company.com">
+                        </div>
+
+                        <div>
+                            <label class="glass-label">Parameter: Execution_Type (Subject)</label>
+                            <select class="glass-input appearance-none">
+                                <option class="text-black">Architecture Proposal</option>
+                                <option class="text-black">Security Audit</option>
+                                <option class="text-black">Talent Acquisition</option>
+                                <option class="text-black">Emergency Scaling</option>
+                            </select>
+                        </div>
+
+                        <div>
+                            <label class="glass-label">Payload Array (Message)</label>
+                            <textarea class="glass-input min-h-[150px] resize-y" placeholder="Initialize payload string..."></textarea>
+                        </div>
+
+                        <button type="submit" class="btn-solid w-full mt-4 flex items-center justify-center gap-2">
+                            <span>Execute Transmission</span>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
+                        </button>
+                    </form>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Simplified Footer -->
+        <footer class="border-t border-white/5 pt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-xs text-gray-600 font-mono reveal">
+            <div>&copy; 2026 NEXUS INNOVATIONS. ALL RIGHTS RESERVED.</div>
+            <div class="flex gap-4">
+                <a href="#" class="hover:text-accent transition-colors">TWITTER</a>
+                <a href="#" class="hover:text-accent transition-colors">GITHUB</a>
+                <a href="#" class="hover:text-accent transition-colors">SYSTEM_STATUS</a>
+            </div>
+        </footer>
+
+    </main>
+
+    <!-- Global Interactions Script -->
+    <script src="script.js"></script>
+</body>
+</html>

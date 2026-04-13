@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NEXUS - Digital Intelligence</title>
+    
+    <!-- Variable Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Inter Tight"', 'sans-serif'],
+                    },
+                    colors: {
+                        base: '#050505',
+                        surface: '#0d0d0e',
+                        surface2: '#161618',
+                        accent: '#43ac9d',
+                    },
+                    spacing: {
+                        '128': '32rem',
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <!-- Custom CSS for Liquid Glassmorphism & Effects -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="antialiased font-sans selection:bg-accent selection:text-black min-h-screen flex flex-col">
+
+    <!-- Thumb-Zone / Floating Navigation -->
+    <nav class="floating-nav liquid-glass">
+        <a href="index.html" class="nav-logo hidden md:block" style="text-decoration:none;">NEXUS</a>
+        <div class="flex items-center space-x-1 md:space-x-2">
+            <a href="index.html" class="nav-link" data-page="index.html">Home</a>
+            <a href="services.html" class="nav-link" data-page="services.html">Services</a>
+            <a href="about.html" class="nav-link hidden md:block" data-page="about.html">About</a>
+            <a href="contact.html" class="nav-link hidden md:block" data-page="contact.html">Contact</a>
+        </div>
+        <a href="contact.html" class="btn-solid py-2 px-4 shadow-[0_0_10px_rgba(67,172,157,0.3)]" style="text-decoration:none;">Get Started</a>
+    </nav>
+
+    <!-- Main Content Envelope -->
+    <main class="flex-grow pt-10 md:pt-32 pb-32 px-4 md:px-8 max-w-7xl mx-auto w-full">
+        
+        <!-- Hero Section -->
+        <header class="min-h-[50vh] flex flex-col justify-center items-start mb-24 reveal relative">
+            <div class="tech-label mb-8">System.init() // 2026.4</div>
+            <h1 class="text-5xl md:text-7xl lg:text-8xl font-medium tracking-tighter leading-[1.05] mb-6">
+                Engineered for <br>
+                <span class="text-accent-gradient italic pr-4">Velocity.</span>
+            </h1>
+            <p style="color:#a1a1aa;" class="text-lg md:text-xl max-w-xl mb-10 leading-relaxed font-light">
+                We synthesize data, interface, and logic into high-density digital infrastructure. Next-generation systems architecture for high-growth enterprises.
+            </p>
+            <div class="flex gap-4">
+                <button class="btn-solid">Initialize Audit</button>
+                <button class="btn-glass">View Documentation</button>
+            </div>
+        </header>
+
+        <!-- Bento Box Features Grid -->
+        <section class="mb-32">
+            <div class="flex justify-between items-end mb-8 reveal">
+                <h2 class="text-3xl md:text-4xl font-medium tracking-tight">Core Modules</h2>
+                <div class="tech-label hidden md:inline-block">Nodes: 04</div>
+            </div>
+
+            <div class="bento-grid">
+                
+                <!-- Main Feature (Large) -->
+                <div class="bento-card liquid-glass col-span-2 row-span-2 p-8 flex flex-col reveal magnetic-wrap">
+                    <div class="magnetic-glow"></div>
+                    <div class="relative z-10 flex flex-col h-full">
+                        <div class="flex justify-between items-start mb-auto">
+                            <div class="w-12 h-12 rounded-full border border-accent/30 flex items-center justify-center text-accent bg-accent/5">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 2 7 12 12 22 7 12 2"></polygon><polyline points="2 17 12 22 22 17"></polyline><polyline points="2 12 12 17 22 12"></polyline></svg>
+                            </div>
+                            <span class="tech-label">PRIORITY_01</span>
+                        </div>
+                        <div class="mt-24">
+                            <h3 class="text-2xl font-medium mb-3">Neural Infrastructure</h3>
+                            <p style="color:#a1a1aa;" class="text-sm leading-relaxed">
+                                Complete overhaul of your codebase using distributed micro-frontends and edge-computing runtimes. Zero latency. Infinite scaling.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Secondary Feature 1 -->
+                <div class="bento-card liquid-glass p-6 md:p-8 flex flex-col reveal magnetic-wrap transition delay-100">
+                    <div class="magnetic-glow"></div>
+                    <div class="relative z-10 h-full flex flex-col justify-between">
+                        <div class="w-8 h-8 rounded-full bg-surface border border-white/10 flex items-center justify-center mb-12">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-gray-300"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path></svg>
+                        </div>
+                        <div>
+                            <h3 class="text-lg font-medium mb-2" style="color:#ffffff;">Data Fabric</h3>
+                            <p style="color:#a1a1aa;" class="text-xs">Real-time analytical meshes mapping unstructured corporate data into vectors.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Secondary Feature 2 -->
+                <div class="bento-card liquid-glass p-6 md:p-8 flex flex-col reveal magnetic-wrap transition delay-200">
+                    <div class="magnetic-glow"></div>
+                    <div class="relative z-10 h-full flex flex-col justify-between">
+                        <div class="w-8 h-8 rounded-full bg-surface border border-white/10 flex items-center justify-center mb-12">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-gray-300"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+                        </div>
+                        <div>
+                            <h3 class="text-lg font-medium mb-2" style="color:#ffffff;">Zero-Trust Net</h3>
+                            <p style="color:#a1a1aa;" class="text-xs">Cryptographic boundaries securing internal microservices without VPNs.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Tertiary Horizontal Feature -->
+                <div class="bento-card liquid-glass col-span-2 p-6 md:p-8 flex items-center justify-between reveal magnetic-wrap transition delay-300">
+                    <div class="magnetic-glow"></div>
+                    <div class="relative z-10 flex flex-col md:flex-row md:items-center justify-between w-full h-full gap-6">
+                        <div>
+                            <h3 class="text-xl font-medium mb-2">Kinetic Interfaces</h3>
+                            <p style="color:#a1a1aa;" class="text-sm max-w-sm">
+                                60fps WebGL experiences and highly interactive DOM manipulation natively compiled.
+                            </p>
+                        </div>
+                        <button class="w-12 h-12 rounded-full bg-white text-black flex items-center justify-center hover:bg-accent transition-colors shrink-0">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+                        </button>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Simplified Footer -->
+        <footer class="border-t border-white/5 pt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-xs text-gray-600 font-mono reveal">
+            <div>&copy; 2026 NEXUS INNOVATIONS. ALL RIGHTS RESERVED.</div>
+            <div class="flex gap-4">
+                <a href="#" class="hover:text-accent transition-colors">TWITTER</a>
+                <a href="#" class="hover:text-accent transition-colors">GITHUB</a>
+                <a href="#" class="hover:text-accent transition-colors">SYSTEM_STATUS</a>
+            </div>
+        </footer>
+
+    </main>
+
+    <!-- Global Interactions Script -->
+    <script src="script.js"></script>
+</body>
+</html>

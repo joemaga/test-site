@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services | NEXUS - Digital Intelligence</title>
+    
+    <!-- Variable Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Inter Tight"', 'sans-serif'],
+                    },
+                    colors: {
+                        base: '#050505',
+                        surface: '#0d0d0e',
+                        surface2: '#161618',
+                        accent: '#43ac9d',
+                    },
+                    spacing: {
+                        '128': '32rem',
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <!-- Custom CSS for Liquid Glassmorphism & Effects -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="antialiased font-sans selection:bg-accent selection:text-black min-h-screen flex flex-col">
+
+    <!-- Thumb-Zone / Floating Navigation -->
+    <nav class="floating-nav liquid-glass">
+        <a href="index.html" class="nav-logo hidden md:block" style="text-decoration:none;">NEXUS</a>
+        <div class="flex items-center space-x-1 md:space-x-2">
+            <a href="index.html" class="nav-link" data-page="index.html">Home</a>
+            <a href="services.html" class="nav-link" data-page="services.html">Services</a>
+            <a href="about.html" class="nav-link hidden md:block" data-page="about.html">About</a>
+            <a href="contact.html" class="nav-link hidden md:block" data-page="contact.html">Contact</a>
+        </div>
+        <a href="contact.html" class="btn-solid py-2 px-4 shadow-[0_0_10px_rgba(67,172,157,0.3)]" style="text-decoration:none;">Get Started</a>
+    </nav>
+
+    <!-- Main Content Envelope -->
+    <main class="flex-grow pt-32 pb-32 px-4 md:px-8 max-w-7xl mx-auto w-full">
+        
+        <!-- Header Section -->
+        <header class="flex flex-col mb-16 reveal relative">
+            <div class="tech-label mb-8 self-start">Scope.map() // Expertise</div>
+            <h1 class="text-4xl md:text-6xl font-medium tracking-tighter leading-[1.05] mb-6">
+                Technical <span class="text-accent-gradient italic">Capabilities</span>
+            </h1>
+            <p style="color:#a1a1aa;" class="text-lg max-w-xl leading-relaxed font-light">
+                Comprehensive digital solutions engineered for high-growth enterprises. We combine strategy, architecture, and deployment protocols to drive systemic results.
+            </p>
+        </header>
+
+        <!-- Services Grid - Using Bento UI concepts but as a consistent card mapping -->
+        <section class="mb-24">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                
+                <!-- Service 1 -->
+                <div class="bento-card liquid-glass p-8 flex flex-col reveal magnetic-wrap">
+                    <div class="magnetic-glow"></div>
+                    <div class="relative z-10 h-full flex flex-col">
+                        <div class="flex justify-between items-center mb-8">
+                            <div class="w-10 h-10 rounded-full border border-white/10 flex items-center justify-center bg-surface">
+                                <span class="text-xs">01</span>
+                            </div>
+                        </div>
+                        <h3 class="text-xl font-medium mb-3 text-white">Data Analytics & AI</h3>
+                        <p style="color:#a1a1aa;" class="text-sm leading-relaxed mb-6 flex-grow">
+                            Unlock the power of your data. We implement advanced analytical meshes and predictive models.
+                        </p>
+                        <div class="flex gap-2 flex-wrap">
+                            <span class="tech-label" style="font-size:0.55rem;">Predictive</span>
+                            <span class="tech-label" style="font-size:0.55rem;">Big Data</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="bento-card liquid-glass p-8 flex flex-col reveal magnetic-wrap transition delay-75">
+                    <div class="magnetic-glow"></div>
+                    <div class="relative z-10 h-full flex flex-col">
+                        <div class="flex justify-between items-center mb-8">
+                            <div class="w-10 h-10 rounded-full border border-white/10 flex items-center justify-center bg-surface">
+                                <span class="text-xs">02</span>
+                            </div>
+                        </div>
+                        <h3 class="text-xl font-medium mb-3 text-white">Cloud Architecture</h3>
+                        <p style="color:#a1a1aa;" class="text-sm leading-relaxed mb-6 flex-grow">
+                            Migrations and edge-computing rollouts designed for 100% uptime and infinite scaling.
+                        </p>
+                        <div class="flex gap-2 flex-wrap">
+                            <span class="tech-label" style="font-size:0.55rem;">AWS/GCP</span>
+                            <span class="tech-label" style="font-size:0.55rem;">DevOps</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="bento-card liquid-glass p-8 flex flex-col reveal magnetic-wrap transition delay-150">
+                    <div class="magnetic-glow"></div>
+                    <div class="relative z-10 h-full flex flex-col">
+                        <div class="flex justify-between items-center mb-8">
+                            <div class="w-10 h-10 rounded-full border border-white/10 flex items-center justify-center bg-surface">
+                                <span class="text-xs">03</span>
+                            </div>
+                        </div>
+                        <h3 class="text-xl font-medium mb-3 text-white">Micro-Frontends</h3>
+                        <p style="color:#a1a1aa;" class="text-sm leading-relaxed mb-6 flex-grow">
+                            Custom application interfaces designed defensively. From ERP interaction layers to natively compiled user apps.
+                        </p>
+                        <div class="flex gap-2 flex-wrap">
+                            <span class="tech-label" style="font-size:0.55rem;">React</span>
+                            <span class="tech-label" style="font-size:0.55rem;">WebGpu</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Service 4 -->
+                <div class="bento-card liquid-glass p-8 flex flex-col reveal magnetic-wrap">
+                    <div class="magnetic-glow"></div>
+                    <div class="relative z-10 h-full flex flex-col">
+                        <div class="flex justify-between items-center mb-8">
+                            <div class="w-10 h-10 rounded-full border border-white/10 flex items-center justify-center bg-surface">
+                                <span class="text-xs">04</span>
+                            </div>
+                        </div>
+                        <h3 class="text-xl font-medium mb-3 text-white">Zero-Trust Security</h3>
+                        <p style="color:#a1a1aa;" class="text-sm leading-relaxed mb-6 flex-grow">
+                            Secure cryptographic boundaries around internal deployments without relying on vulnerable VPNs.
+                        </p>
+                        <div class="flex gap-2 flex-wrap">
+                            <span class="tech-label" style="font-size:0.55rem;">Audits</span>
+                            <span class="tech-label" style="font-size:0.55rem;">SOC2</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Service 5 -->
+                <div class="bento-card liquid-glass p-8 flex flex-col reveal magnetic-wrap transition delay-75">
+                    <div class="magnetic-glow"></div>
+                    <div class="relative z-10 h-full flex flex-col">
+                        <div class="flex justify-between items-center mb-8">
+                            <div class="w-10 h-10 rounded-full border border-white/10 flex items-center justify-center bg-surface">
+                                <span class="text-xs">05</span>
+                            </div>
+                        </div>
+                        <h3 class="text-xl font-medium mb-3 text-white">Kinetic UI/UX</h3>
+                        <p style="color:#a1a1aa;" class="text-sm leading-relaxed mb-6 flex-grow">
+                            Engineered aesthetic experiences. High-contrast, motion-driven design systems mapped to cognitive heuristics.
+                        </p>
+                        <div class="flex gap-2 flex-wrap">
+                            <span class="tech-label" style="font-size:0.55rem;">Systems</span>
+                            <span class="tech-label" style="font-size:0.55rem;">Figma</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Service 6 -->
+                <div class="bento-card liquid-glass p-8 flex flex-col reveal magnetic-wrap transition delay-150">
+                    <div class="magnetic-glow"></div>
+                    <div class="relative z-10 h-full flex flex-col">
+                        <div class="flex justify-between items-center mb-8">
+                            <div class="w-10 h-10 rounded-full border border-white/10 flex items-center justify-center bg-surface">
+                                <span class="text-xs">06</span>
+                            </div>
+                        </div>
+                        <h3 class="text-xl font-medium mb-3 text-white">Strategic Parsing</h3>
+                        <p style="color:#a1a1aa;" class="text-sm leading-relaxed mb-6 flex-grow">
+                            Translate analog business models into scalable digital logic trees. Technical roadmap generation.
+                        </p>
+                        <div class="flex gap-2 flex-wrap">
+                            <span class="tech-label" style="font-size:0.55rem;">Roadmaps</span>
+                            <span class="tech-label" style="font-size:0.55rem;">Consult</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Simplified Footer -->
+        <footer class="border-t border-white/5 pt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-xs text-gray-600 font-mono reveal">
+            <div>&copy; 2026 NEXUS INNOVATIONS. ALL RIGHTS RESERVED.</div>
+            <div class="flex gap-4">
+                <a href="#" class="hover:text-accent transition-colors">TWITTER</a>
+                <a href="#" class="hover:text-accent transition-colors">GITHUB</a>
+                <a href="#" class="hover:text-accent transition-colors">SYSTEM_STATUS</a>
+            </div>
+        </footer>
+
+    </main>
+
+    <!-- Global Interactions Script -->
+    <script src="script.js"></script>
+</body>
+</html>
